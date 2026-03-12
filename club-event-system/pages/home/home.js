@@ -1,0 +1,12 @@
+Page({
+  goVote(){
+    wx.navigateTo({
+      url:'/pages/vote/vote'
+    })
+  },
+  goSignup(){
+    wx.navigateTo({
+      url:'/pages/signup/signup'
+    })
+  }
+})

@@ -1,0 +1,14 @@
+page{
+  background:#f5f5f5;
+  font-family:Arial;
+}
+.container{
+  padding:30rpx;
+}
+.title{
+  font-size:36rpx;
+  margin-bottom:30rpx;
+}
+button{
+  margin-top:30rpx;
+}

@@ -1,0 +1,7 @@
+<view class="container">
+<view class="title">社团活动系统</view>
+
+<button bindtap="goVote">时间投票</button>
+<button bindtap="goSignup">活动报名</button>
+
+</view>

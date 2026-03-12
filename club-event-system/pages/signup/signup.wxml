@@ -1,0 +1,10 @@
+<view class="container">
+<view class="title">活动报名</view>
+
+<form bindsubmit="submit">
+<input name="name" placeholder="姓名"/>
+<input name="student" placeholder="学号"/>
+<button formType="submit">提交报名</button>
+</form>
+
+</view>

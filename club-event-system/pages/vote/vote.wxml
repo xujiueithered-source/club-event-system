@@ -1,0 +1,11 @@
+<view class="container">
+<view class="title">选择你有空的时间</view>
+
+<checkbox-group bindchange="onChange">
+<label wx:for="{{slots}}" wx:key="index">
+<checkbox value="{{item}}"/> {{item}}
+</label>
+</checkbox-group>
+
+<button bindtap="submit">提交投票</button>
+</view>

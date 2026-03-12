@@ -1,0 +1,10 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/vote/vote",
+    "pages/signup/signup"
+  ],
+  "window": {
+    "navigationBarTitleText": "Club Event System"
+  }
+}
